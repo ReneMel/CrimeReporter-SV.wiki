@@ -273,4 +273,12 @@ Es una librería de Python que nos va a permitir obtener datos desde la platafor
 
 ### **Logica de Tweetpy.**
 
-**1. Como Primer punto se necesita:** Los hiperplanos son límites de decisión que se utilizan para predecir la salida del algoritmo.
+**1. Como Primer punto se necesita:** 
+```python
+import tweepy
+import pandas as pd
+from wit import Wit
+import copy
+import json
+from csv import writer
+```
