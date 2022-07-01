@@ -397,3 +397,8 @@ if __name__ == '__main__':
     scrape(numtweet)
     print('Scraping has completed!')
 ```
+## **2.4 Wit. Ai:**
+Es una herramienta de inteligencia artificial que responde tanto a comandos escritos como hablados, esta herramienta sirve para la construcción de bots para los usuarios.
+
+### **Logica de Wit. Ai.** 
+**1. Como Primer punto se necesita:** 
