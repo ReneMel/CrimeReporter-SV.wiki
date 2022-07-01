@@ -31,6 +31,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. [Desarrollo de la página web](https://github.com/CesarRosales16/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico-%F0%9F%94%A7/#22-desarrollo-de-la-p%C3%A1gina-web)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3. [Tweetpy](https://github.com/CesarRosales16/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico-%F0%9F%94%A7/#22-desarrollo-de-la-p%C3%A1gina-web)
+
 # 1. Bases teóricas
 ## 1.1 Suport Vector Machine (SVM)
 En el aprendizaje automático, las máquinas de vectores de soporte, en inglés, _Support Vector Machine (SVM)_, son modelos de aprendizaje supervisado con algoritmos de aprendizaje asociados que analizan los datos para el análisis de clasificación y regresión. En el caso de la regresión con vectores de soporte o apoyo, la línea que se requiere para ajustar los datos se denomina **hiperplano**, en ingles, _hyperplane_ y al modelo se le conoce como _**Support Vector Regression (SVR)**_.
