@@ -33,7 +33,7 @@
 
 3.[Herramientas Nuevas](https://github.com/ReneMel/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico%F0%9F%94%A7#3-herramientas-nuevas)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1. [Tweetpy](https://github.com/ReneMel/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico%F0%9F%94%A7#31-tweetpy)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1. [Tweepy](https://github.com/ReneMel/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico%F0%9F%94%A7#31-tweetpy)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2. [Wit. Ai](https://github.com/ReneMel/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico%F0%9F%94%A7#32-wit-ai)
 
@@ -274,13 +274,13 @@ def predict():
         return ('No model here to use')
 ```
 # 3. Herramientas Nuevas
-## **3.1 Tweetpy:**
+## **3.1 Tweepy:**
 Es una librería de Python que nos va a permitir obtener datos desde la plataforma de Twitter de manera bastante rápida y eficiente para la obtención de estos. En general este tipo de conectores están mantenidos por la comunidad.
 
-### **3.1.1 Logica de Tweetpy.** 
+### **3.1.1 Logica de Tweepy.** 
 
 **1. Como Primer punto se necesita:** 
-La función de Tweetpy es una libreria open source donde nosotros nos basamos en traer toda la información de todas las muertes que han  sido registradas a nivel nacional , mediante Tweets populares tales como #MuertesSv #AsesinatosSv #Homicidios, etc.
+La función de Tweepy es una libreria open source donde nosotros nos basamos en traer toda la información de todas las muertes que han  sido registradas a nivel nacional , mediante Tweets populares tales como #MuertesSv #AsesinatosSv #Homicidios, etc.
 ```python
 import tweepy
 import pandas as pd
