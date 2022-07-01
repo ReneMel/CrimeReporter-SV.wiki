@@ -31,7 +31,10 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. [Desarrollo de la página web](https://github.com/CesarRosales16/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico-%F0%9F%94%A7/#22-desarrollo-de-la-p%C3%A1gina-web)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3. [Tweetpy](https://github.com/ReneMel/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico%F0%9F%94%A7#23-tweetpy)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 [Herramientas Nuevas](https://github.com/ReneMel/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico%F0%9F%94%A7#23-tweetpy)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1. [Tweetpy](https://github.com/ReneMel/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico%F0%9F%94%A7#23-tweetpy)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2. [Wit. Ai](https://github.com/ReneMel/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico%F0%9F%94%A7#23-tweetpy)
 
 # 1. Bases teóricas
 ## 1.1 Suport Vector Machine (SVM)
