@@ -33,7 +33,7 @@
 
 3.[Herramientas Nuevas](https://github.com/ReneMel/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico%F0%9F%94%A7#3-herramientas-nuevas)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1. [Tweepy](https://github.com/ReneMel/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico%F0%9F%94%A7#31-tweetpy)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1. [Tweepy](https://github.com/ReneMel/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico%F0%9F%94%A7#31-tweepy)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2. [Wit. Ai](https://github.com/ReneMel/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico%F0%9F%94%A7#32-wit-ai)
 
