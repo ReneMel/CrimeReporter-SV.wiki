@@ -277,7 +277,7 @@ def predict():
 ## **3.1 Tweetpy:**
 Es una librería de Python que nos va a permitir obtener datos desde la plataforma de Twitter de manera bastante rápida y eficiente para la obtención de estos. En general este tipo de conectores están mantenidos por la comunidad.
 
-### **Logica de Tweetpy.** 
+### **3.1.1 Logica de Tweetpy.** 
 
 **1. Como Primer punto se necesita:** 
 La función de Tweetpy es una libreria open source donde nosotros nos basamos en traer toda la información de todas las muertes que han  sido registradas a nivel nacional , mediante Tweets populares tales como #MuertesSv #AsesinatosSv #Homicidios, etc.
@@ -404,8 +404,8 @@ if __name__ == '__main__':
 ## **3.2 Wit. Ai:**
 Es una herramienta de inteligencia artificial que responde tanto a comandos escritos como hablados, esta herramienta sirve para la construcción de bots para los usuarios.
 
-### **Logica de Wit. Ai.** 
-**1. Como Primer punto se necesita:** Mandar a llamar al Bot, para que este 
+### **3.2.1 Logica de Wit. Ai.** 
+**1. Como Primer punto se necesita:** Mandar a llamar al Bot, para que este permita interactuar con sus productos mediante voz y texto.
 
 ```python
 import dateutil
