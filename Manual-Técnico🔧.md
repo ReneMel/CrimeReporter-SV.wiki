@@ -268,4 +268,5 @@ def predict():
         return ('No model here to use')
 ```
 
-**2.3 Tweetpy:**
+## **2.3 Tweetpy:**
+Es una librería de Python que nos va a permitir obtener datos desde la plataforma de Twitter de manera bastante rápida y eficiente para la obtención de estos. En general este tipo de conectores están mantenidos por la comunidad.
