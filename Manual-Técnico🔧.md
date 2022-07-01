@@ -274,7 +274,7 @@ Es una librería de Python que nos va a permitir obtener datos desde la platafor
 ### **Logica de Tweetpy.** 
 
 **1. Como Primer punto se necesita:** 
-La función de Tweetopy donde es una libreria open source donde nosotros nos basamos en traer toda la información de todas las muertes que han  sido registradas a nivel nacional , mediante Tweets populares tales como #MuertesSv #AsesinatosSv #Homicidios, etc.
+La función de Tweetpy donde es una libreria open source donde nosotros nos basamos en traer toda la información de todas las muertes que han  sido registradas a nivel nacional , mediante Tweets populares tales como #MuertesSv #AsesinatosSv #Homicidios, etc.
 ```python
 import tweepy
 import pandas as pd
