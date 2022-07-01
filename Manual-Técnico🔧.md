@@ -269,8 +269,8 @@ def predict():
         print('Train the model first')
         return ('No model here to use')
 ```
-
-## **2.3 Tweetpy:**
+# 3. Herramientas Nuevas
+## **3.1 Tweetpy:**
 Es una librería de Python que nos va a permitir obtener datos desde la plataforma de Twitter de manera bastante rápida y eficiente para la obtención de estos. En general este tipo de conectores están mantenidos por la comunidad.
 
 ### **Logica de Tweetpy.** 
@@ -397,7 +397,7 @@ if __name__ == '__main__':
     scrape(numtweet)
     print('Scraping has completed!')
 ```
-## **2.4 Wit. Ai:**
+## **3.2 Wit. Ai:**
 Es una herramienta de inteligencia artificial que responde tanto a comandos escritos como hablados, esta herramienta sirve para la construcción de bots para los usuarios.
 
 ### **Logica de Wit. Ai.** 
