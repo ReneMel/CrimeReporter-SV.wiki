@@ -270,3 +270,7 @@ def predict():
 
 ## **2.3 Tweetpy:**
 Es una librería de Python que nos va a permitir obtener datos desde la plataforma de Twitter de manera bastante rápida y eficiente para la obtención de estos. En general este tipo de conectores están mantenidos por la comunidad.
+
+### **Logica de Tweetpy.**
+
+**1. Como Primer punto se necesita:** Los hiperplanos son límites de decisión que se utilizan para predecir la salida del algoritmo.
