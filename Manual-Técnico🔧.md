@@ -401,4 +401,15 @@ if __name__ == '__main__':
 Es una herramienta de inteligencia artificial que responde tanto a comandos escritos como hablados, esta herramienta sirve para la construcción de bots para los usuarios.
 
 ### **Logica de Wit. Ai.** 
-**1. Como Primer punto se necesita:** 
+**1. Como Primer punto se necesita:** Mandar a llamar al Bot, para que este 
+
+```python
+import dateutil
+import tweepy
+import pandas as pd
+from wit import Wit
+from csv import writer
+from datetime import timedelta
+from datetime import date
+```
+
