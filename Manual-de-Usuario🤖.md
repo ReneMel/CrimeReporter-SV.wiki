@@ -1,8 +1,4 @@
 
-    <span>
-      <a href="#" target="blank"><img src="https://github.com/dannielarenderos/WebMappingMunicipiosRiosCerrosES/blob/main/img/CrimeReporterLOGO.png" width="500" alt="Crime Reporter SV" /></a>
-    </span>
-    <br/>
     
 </p>
 
@@ -64,4 +60,3 @@
     <img src="https://github.com/CesarRosales16/CrimeReporter-SV/blob/documentacion/img/botonpred.jpg"  alt="VentanaModal" width="auto" height="auto">
 </p>
 
-![Boton](blob:https://web.whatsapp.com/2b595dda-6eea-4a82-bfa4-a0535a092faf)<br> <p align="center">
