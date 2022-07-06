@@ -55,7 +55,7 @@
 </p>
 
 ### Botón año 2022 
-<p> Botón permite mostrar en el mapa  los datos del mes de Junio del año 2022 </p>
+<p> Botón permite mostrar en el mapa los datos del mes de Junio del año 2022 </p>
 <p align="center">
     <img src="https://user-images.githubusercontent.com/100162807/177438871-a07645cc-9fff-4721-a2c1-a48634512f7a.png"  alt="VentanaModal" width="auto" height="auto">
 </p>
