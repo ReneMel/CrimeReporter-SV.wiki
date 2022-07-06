@@ -57,6 +57,7 @@
 ### Botón de nuevo año 2022 actualizado
 <p> Botón permite mostrar en el mapa  las predicciones del año 2022 seleccionado </p>
 <p align="center">
-    <img src="https://github.com/CesarRosales16/CrimeReporter-SV/blob/documentacion/img/botonpred.jpg"  alt="VentanaModal" width="auto" height="auto">
+    <img src="https://user-images.githubusercontent.com/100162807/177438871-a07645cc-9fff-4721-a2c1-a48634512f7a.png"  alt="VentanaModal" width="auto" height="auto">
 </p>
+
 
